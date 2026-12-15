@@ -7,11 +7,11 @@
 
 ## Visual Thesis
 
-Dark interface chaleureuse inspirée de Charm.sh — fond sombre profond (#13111c) sans froideur, violet nixdash (#8B5CF6) comme accent principal. Typographie à 4 niveaux : **Audiowide** pour le hero (impact digital futuriste), **Dela Gothic One** pour les headers (bold, tranchée, massive), **Outfit** pour le body (géométrique soft, lisible), **JetBrains Mono** pour le code et éléments terminal. Composants aux bords légèrement arrondis avec surfaces subtiles (cards avec bordures fines translucides). Personnalité via éléments terminal stylisés et ASCII art. Ambiance dev tool propre avec chaleur humaine.
+Warm dark interface inspired by Charm.sh: a deep dark background (#13111c) that never feels cold, with nixdash violet (#8B5CF6) as the main accent. Four type levels: **Audiowide** for the hero (futuristic digital impact), **Dela Gothic One** for headers (bold, sharp, massive), **Outfit** for body text (soft geometric, readable), **JetBrains Mono** for code and terminal elements. Slightly rounded components with subtle surfaces (cards with thin translucent borders). Personality comes from styled terminal elements and ASCII art. A clean dev tool mood with human warmth.
 
 ## Interaction Thesis
 
-Animations moyennes-rapides (150-300ms), easings smooth ease-out. Hover avec légère élévation et glow violet subtil. Scroll-triggered reveals avec fade-in + léger translateY et stagger sur les listes. Hero avec stagger entry séquentiel. Pas de parallax, pas de bounce, pas d'elastic, pas de scroll hijacking — tout reste fluide et discret, le contenu prime sur le spectacle.
+Medium-fast animations (150-300ms) with smooth ease-out easings. Hover with a slight lift and a subtle violet glow. Scroll-triggered reveals with a fade-in, a light translateY and a stagger on lists. Hero with a sequential stagger entry. No parallax, no bounce, no elastic, no scroll hijacking: everything stays fluid and discreet, content comes before spectacle.
 
 ---
 
@@ -79,18 +79,18 @@ Animations moyennes-rapides (150-300ms), easings smooth ease-out. Hover avec lé
 
 | Role | Font | Weight(s) | Fallback | Usage |
 |---|---|---|---|---|
-| **Hero** | Audiowide | 400 | cursive, sans-serif | Hero headline only — digital, futuriste |
-| **Display** | Dela Gothic One | 400 | sans-serif | Headers, section titles — bold, tranchée |
-| **Body** | Outfit | 300, 400, 500, 600 | sans-serif | Body text, UI elements — soft, lisible |
+| **Hero** | Audiowide | 400 | cursive, sans-serif | Hero headline only — digital, futuristic |
+| **Display** | Dela Gothic One | 400 | sans-serif | Headers, section titles — bold, sharp |
+| **Body** | Outfit | 300, 400, 500, 600 | sans-serif | Body text, UI elements — soft, readable |
 | **Mono** | JetBrains Mono | 400, 500, 700 | monospace | Code blocks, terminal elements, commands |
 
-**Why Audiowide:** Racing/tech feel, arrondie mais digitale. Utilisée uniquement pour le hero — elle crée un impact immédiat sans saturer.
+**Why Audiowide:** Racing/tech feel, rounded but digital. Used only for the hero, where it makes an immediate impact without becoming too much.
 
-**Why Dela Gothic One:** Massive, japonaise/brutale, formes tranchées. Parfaite pour les titres de sections — identitaire et mémorable.
+**Why Dela Gothic One:** Massive, Japanese/brutalist, sharp shapes. Perfect for section titles: distinctive and memorable.
 
-**Why Outfit:** Géométrique mais soft, excellent en body. Assez neutre pour laisser briller Audiowide et Dela Gothic, mais avec plus de personnalité qu'Inter.
+**Why Outfit:** Geometric but soft, excellent for body text. Neutral enough to let Audiowide and Dela Gothic shine, with more personality than Inter.
 
-**Why JetBrains Mono:** Standard dev, lisible, ligatures. Cohérent avec l'univers terminal de nixdash.
+**Why JetBrains Mono:** Dev standard, readable, ligatures. Consistent with the terminal world of nixdash.
 
 ### Type Scale
 
@@ -108,12 +108,12 @@ Animations moyennes-rapides (150-300ms), easings smooth ease-out. Hover avec lé
 
 ### Typography Rules
 
-- **Audiowide** exclusivement pour le hero — jamais ailleurs.
-- **Dela Gothic One** n'a qu'un seul weight (400) mais c'est déjà bold par nature.
-- **Letter-spacing:** +0.03em sur Audiowide hero, +0.01em sur Dela Gothic headers, normal sur Outfit.
-- **Max line length:** 70ch pour le body text.
-- **No underlines on links.** Couleur + hover shift.
-- **Uppercase** autorisé sur les badges et petits labels (Outfit 500).
+- **Audiowide** for the hero only, never anywhere else.
+- **Dela Gothic One** has a single weight (400), but it is already bold by nature.
+- **Letter-spacing:** +0.03em on the Audiowide hero, +0.01em on Dela Gothic headers, normal on Outfit.
+- **Max line length:** 70ch for body text.
+- **No underlines on links.** Color + hover shift.
+- **Uppercase** allowed on badges and small labels (Outfit 500).
 
 ---
 
@@ -156,10 +156,10 @@ Base unit: **4px**
 
 ### Radius Rules
 
-- **Default: `radius-md` (8px).** Clean developer tool — slightly rounded, jamais sharp brutalist.
+- **Default: `radius-md` (8px).** Clean developer tool — slightly rounded, never sharp brutalist.
 - Interactive elements (buttons, inputs): `radius-sm` (6px).
-- Cards et containers: `radius-md` à `radius-lg`.
-- Le look est "soft" sans être "bubbly" — jamais > 16px sauf pills.
+- Cards and containers: `radius-md` to `radius-lg`.
+- The look is "soft" without being "bubbly": never > 16px except pills.
 
 ---
 
@@ -177,10 +177,10 @@ Depth through subtle shadows and border glow, not heavy elevation.
 
 ### Shadow Rules
 
-- Ombre subtile, jamais lourde.
-- Glow violet pour les éléments focus/featured — signature visuelle.
+- Subtle shadows, never heavy.
+- Violet glow for focused/featured elements: the visual signature.
 - NO harsh drop shadows.
-- NO elevation system complexe — 2 niveaux max (sm, md).
+- NO complex elevation system: 2 levels max (sm, md).
 
 ---
 
@@ -374,10 +374,10 @@ easing: --ease-out
 stagger: --stagger-fast (50ms) for lists
 ```
 
-### Hero Entry (stagger séquentiel)
+### Hero Entry (sequential stagger)
 
 ```
-Order: logo ASCII → badge version → title (Audiowide) → subtitle → install command → CTA buttons
+Order: logo ASCII → version badge → title (Audiowide) → subtitle → install command → CTA buttons
 Per-element: opacity 0 → 1, translateY 30px → 0
 Duration: 500ms per element
 Stagger: 120ms between elements
@@ -394,7 +394,7 @@ Total sequence: ~1.2s
 - Floating/bobbing loops
 - Scale > 1.05 on hover
 - Gradient animations
-- Lens/blur effects animés
+- Animated lens/blur effects
 - Auto-playing carousels
 
 ---
@@ -405,18 +405,18 @@ Total sequence: ~1.2s
 
 1. **Navbar** — Logo + nav links + GitHub star button
 2. **Hero** — ASCII logo + Audiowide title + tagline + install command + CTA
-3. **Terminal Demo** — Terminal window animé montrant nixdash en action
-4. **Features** — Grid de feature cards (search, install, shell, flakes, shortcuts, config)
-5. **Installation** — Commands par plateforme (Nix flake, nix profile)
-6. **Shortcuts** — Table des raccourcis clavier
-7. **CTA** — Call-to-action final vers docs/GitHub
+3. **Terminal Demo** — Animated terminal window showing nixdash in action
+4. **Features** — Grid of feature cards (search, install, shell, flakes, shortcuts, config)
+5. **Installation** — Commands per platform (Nix flake, nix profile)
+6. **Shortcuts** — Keyboard shortcuts table
+7. **CTA** — Final call to action to docs/GitHub
 8. **Footer** — Links, license, credits
 
 ### Documentation
 
 - Sidebar navigation
 - Pages: Overview, Installation, Commands, Configuration, Shortcuts, FAQ
-- Clean reading experience, max-width 70ch sur le contenu
+- Clean reading experience, max-width 70ch on content
 
 ---
 
@@ -472,7 +472,7 @@ All interactive elements: `outline: 2px solid --accent; outline-offset: 2px;`
 - Gradient fills on backgrounds or text
 - Heavy box-shadow elevation systems
 - Rounded corners > 16px (except pills)
-- Neon glow effects excessifs
+- Excessive neon glow effects
 - Floating/hovering decorative elements
 - Parallax scrolling
 - Smooth scroll libraries
