@@ -1,68 +1,68 @@
 # update-website
 
-Met a jour le site officiel nixdash-site suite aux changements du package nixdash.
+Updates the official nixdash-site website after changes to the nixdash package.
 
 ## Instructions
 
-Tu dois effectuer les etapes suivantes :
+Follow these steps:
 
-### 1. Analyser les changements recents sur nixdash
+### 1. Review the recent nixdash changes
 
-- Lire les commits recents avec `git log --oneline -10`
-- Identifier les changements importants (nouvelles features, corrections de bugs, modifications de comportement)
-- Lire le fichier `nixdash.sh` et les modules dans `lib/` pour comprendre les fonctionnalites actuelles
-- Lire le `README.md` pour voir la documentation actuelle du package
+- Read the recent commits with `git log --oneline -10`
+- Spot the important changes (new features, bug fixes, behavior changes)
+- Read `nixdash.sh` and the modules in `lib/` to understand the current features
+- Read `README.md` for the current package documentation
 
-### 2. Naviguer vers le projet nixdash-site
+### 2. Go to the nixdash-site project
 
-- Aller dans le dossier `../nixdash-site` (par rapport au projet nixdash actuel)
-- Verifier que tu es sur la branche main et que le repo est a jour avec `git pull`
+- Go to the `../nixdash-site` folder (relative to the current nixdash project)
+- Check that you are on the main branch and that the repo is up to date with `git pull`
 
-### 3. Creer une branche pour les modifications
+### 3. Create a branch for the changes
 
-- Creer une nouvelle branche avec un nom descriptif base sur les changements, par exemple : `update-docs-v0.x.x` ou `sync-website-[feature]`
+- Create a new branch with a descriptive name based on the changes, for example `update-docs-v0.x.x` or `sync-website-[feature]`
 
-### 4. Mettre a jour le site web
+### 4. Update the website
 
-Analyser et mettre a jour les fichiers suivants selon les changements detectes :
+Review and update the following files according to the changes found:
 
-**Constantes** (`src/lib/utils/constants.ts`) :
-- Mettre a jour la version dans `SITE_CONFIG`
-- Mettre a jour les features `FEATURES` si necessaire
-- Mettre a jour les raccourcis `SHORTCUTS` si ils ont change
-- Mettre a jour les commandes d'installation `INSTALL_COMMANDS`
+**Constants** (`src/lib/utils/constants.ts`):
+- Update the version in `SITE_CONFIG`
+- Update the `FEATURES` if needed
+- Update the `SHORTCUTS` if they changed
+- Update the `INSTALL_COMMANDS`
 
-**Homepage** (`src/app/page.tsx` et composants dans `src/components/landing/`) :
-- Mettre a jour le terminal demo (`TerminalDemo.tsx`) si les menus du hub ont change
-- Verifier que les features cards correspondent aux fonctionnalites actuelles
+**Homepage** (`src/app/page.tsx` and the components in `src/components/landing/`):
+- Update the terminal demo (`TerminalDemo.tsx`) if the hub menus changed
+- Check that the feature cards match the current features
 
-**Documentation** (`src/app/docs/`) :
-- `page.tsx` - overview generale
-- `installation/page.tsx` - instructions d'installation
-- `commands/page.tsx` - documentation des commandes
-- `configuration/page.tsx` - options de configuration
-- `shortcuts/page.tsx` - raccourcis clavier
-- `faq/page.tsx` - questions frequentes
+**Documentation** (`src/app/docs/`):
+- `page.tsx` - general overview
+- `installation/page.tsx` - install instructions
+- `commands/page.tsx` - command documentation
+- `configuration/page.tsx` - configuration options
+- `shortcuts/page.tsx` - keyboard shortcuts
+- `faq/page.tsx` - frequently asked questions
 
-### 5. Verifier le build
+### 5. Check the build
 
-- Lancer `npx next build` et verifier qu'il n'y a pas d'erreurs
+- Run `npx next build` and check that there are no errors
 
-### 6. Commit et Push
+### 6. Commit and push
 
-- Faire un commit avec un message clair decrivant les mises a jour
-- Pousser la branche sur le remote
+- Commit with a clear message describing the updates
+- Push the branch to the remote
 
-### 7. Creer la Pull Request
+### 7. Create the pull request
 
-- Utiliser `gh pr create` pour creer une PR
-- Le titre doit etre descriptif (ex: "docs: sync website with nixdash v0.3.0")
-- Le body doit lister les changements effectues sur le site
+- Use `gh pr create` to create a PR
+- The title must be descriptive (e.g. "docs: sync website with nixdash v0.3.0")
+- The body must list the changes made to the website
 
-## Notes importantes
+## Important notes
 
-- Respecter le MASTER.md (design system) du projet nixdash-site
-- Toujours verifier que le site compile correctement avant de creer la PR
-- Ne pas modifier le style ou le design sauf si c'est explicitement demande
-- Se concentrer sur le contenu et la documentation
-- Retourner l'URL de la PR a la fin
+- Follow the MASTER.md (design system) of the nixdash-site project
+- Always check that the website builds before creating the PR
+- Do not change the style or the design unless explicitly asked
+- Focus on content and documentation
+- Return the PR URL at the end
